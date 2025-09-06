@@ -1,2 +1,6 @@
 # Echo-Server-Client
-Its a basic practic projrct by me for socket understand
+It's a basic practice project by me for socket understanding
+
+You can understand socket functions via this program
+. There is a network.py and a client.py
+. When the client sends data to the server, the server returns the same data
